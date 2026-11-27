@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal Rotation Controller</string>
+    <string name="accessibility_description">Detects which app is on screen so Personal Rotation Controller can apply the screen rotation you chose for that app. It does not read screen content, passwords or messages, and it works fully offline.</string>
+</resources>
