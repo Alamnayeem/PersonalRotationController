@@ -374,7 +374,7 @@ fun SettingsTab(vm: MainViewModel) {
                     Modifier.weight(1f),
                     style = MaterialTheme.typography.bodyMedium
                 )
-                Switch(checked = vm.toastOnLock, onCheckedChange = { vm.setToastOnLock(it) })
+                Switch(checked = vm.toastOnLock, onCheckedChange = { vm.updateToastOnLock(it) })
             }
             Body(
                 "Your own rotation settings are saved before the first change and put back when " +

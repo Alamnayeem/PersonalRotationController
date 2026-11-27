@@ -47,7 +47,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (!on) restoreNow()
     }
 
-    fun setToastOnLock(on: Boolean) {
+    fun updateToastOnLock(on: Boolean) {
         prefs.toastOnLock = on
         toastOnLock = on
     }
